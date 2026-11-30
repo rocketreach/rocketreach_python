@@ -4,3 +4,4 @@ build: pip
 installed_to: N/A
 pr-tests: EXEMPT
 codeowners: EXEMPT
+infosec-criticality: high
